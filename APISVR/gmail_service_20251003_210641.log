@@ -1,0 +1,28 @@
+2025-10-03 21:06:41,516 - mcp.server.lowlevel.server - DEBUG - Initializing server 'Gmail Manager'
+2025-10-03 21:06:41,516 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListToolsRequest
+2025-10-03 21:06:41,516 - mcp.server.lowlevel.server - DEBUG - Registering handler for CallToolRequest
+2025-10-03 21:06:41,516 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourcesRequest
+2025-10-03 21:06:41,516 - mcp.server.lowlevel.server - DEBUG - Registering handler for ReadResourceRequest
+2025-10-03 21:06:41,516 - mcp.server.lowlevel.server - DEBUG - Registering handler for PromptListRequest
+2025-10-03 21:06:41,516 - mcp.server.lowlevel.server - DEBUG - Registering handler for GetPromptRequest
+2025-10-03 21:06:41,516 - mcp.server.lowlevel.server - DEBUG - Registering handler for ListResourceTemplatesRequest
+2025-10-03 21:06:41,520 - gmail_server - INFO - Initializing GmailService with creds file: client_secret_03102025.json
+2025-10-03 21:06:41,520 - gmail_server - INFO - Loading token from file
+2025-10-03 21:06:41,521 - gmail_server - INFO - Token retrieved successfully
+2025-10-03 21:06:41,522 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-10-03 21:06:41,523 - gmail_server - INFO - Gmail service initialized
+2025-10-03 21:06:41,523 - googleapiclient.discovery - DEBUG - URL being requested: GET https://gmail.googleapis.com/gmail/v1/users/me/profile?alt=json
+2025-10-03 21:06:41,925 - gmail_server - INFO - User email retrieved: heysanjeev1110@gmail.com
+2025-10-03 21:06:41,931 - asyncio - DEBUG - Using selector: KqueueSelector
+2025-10-03 21:06:41,941 - mcp.server.lowlevel.server - DEBUG - Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2025-10-03 21:06:41,942 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x108a250f0>
+2025-10-03 21:06:41,943 - mcp.server.lowlevel.server - INFO - Processing request of type CallToolRequest
+2025-10-03 21:06:41,943 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type CallToolRequest
+2025-10-03 21:06:41,943 - mcp.server.lowlevel.server - DEBUG - Tool cache miss for send_email, refreshing cache
+2025-10-03 21:06:41,945 - googleapiclient.discovery - DEBUG - URL being requested: POST https://gmail.googleapis.com/gmail/v1/users/me/messages/send?alt=json
+2025-10-03 21:06:42,396 - gmail_server - INFO - Message sent: 199aab7e29099cb6
+2025-10-03 21:06:42,397 - mcp.server.lowlevel.server - DEBUG - Response sent
+2025-10-03 21:06:42,401 - mcp.server.lowlevel.server - DEBUG - Received message: <mcp.shared.session.RequestResponder object at 0x108a24a90>
+2025-10-03 21:06:42,402 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2025-10-03 21:06:42,402 - mcp.server.lowlevel.server - DEBUG - Dispatching request of type ListToolsRequest
+2025-10-03 21:06:42,402 - mcp.server.lowlevel.server - DEBUG - Response sent
